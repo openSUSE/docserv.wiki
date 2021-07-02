@@ -5,7 +5,7 @@ For example, to allow categorizing content as "Product documentation" versus "Be
 
 = Related issues and existing work
 
-* #39
+* https://github.com/openSUSE/docserv/issues/39
 * `feature/site-sections` branch
 
 = Work to be done
@@ -29,3 +29,8 @@ For example, to allow categorizing content as "Product documentation" versus "Be
 . Use site-sections in product config
 . Create HTML templates for site sections
 . Add CSS bits to render tabs
+
+== Unsolved issues
+
+* How does this feature interact with the current templates that align around supported/unsupported
+** General plan is to get rid of this of the supported/unsupported distinction and just display unsupported product below supported products on the homepage
